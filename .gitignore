@@ -1,0 +1,23 @@
+# Virtual Environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Output
+output/
+
+# Images (optional)
+images/processed/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
