@@ -64,9 +64,5 @@ OCR_Detection/
 │   ├── preprocessing.py    # Industrial image preprocessing
 │   ├── visualizer.py       # Bounding box overlay renderer
 │   └── utils.py            # Save/export utilities
-├── config/                 # Configuration files
-├── data/                   # Input data
-├── models/                 # Model weights (auto-downloaded)
-├── output/                 # Saved screenshots and results
-└── requirements.txt
+
 ```
